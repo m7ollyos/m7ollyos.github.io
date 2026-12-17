@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影音在线中文资源在线_高清影视与中文资源平台_在线观影指南</title>
+<meta name="description" content="影音在线中文资源在线平台，汇集高清影视、纪录片、音乐与中文音频资源，提供在线观影指南、分类筛选与资源更新动态，畅享流畅稳定的中文影音体验。">
+<meta name="keywords" content="影音在线中文资源在线,影音在线,中文资源,高清影视,在线观影">
+<meta name="author" content="影音在线中文资源在线">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zhongwen-yingyin-online.example/">
+<meta property="og:title" content="影音在线中文资源在线_高清影视与中文资源平台_在线观影指南">
+<meta property="og:description" content="影音在线中文资源在线平台，汇集高清影视、纪录片、音乐与中文音频资源，提供在线观影指南与分类筛选。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5fa8;
+  --brand-dark:#154273;
+  --brand-soft:#e6eef8;
+  --accent:#e0862a;
+  --accent-soft:#fdf1e2;
+  --ink:#1b2430;
+  --ink-soft:#48566a;
+  --line:#d7dfea;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,66,115,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* 顶部条 */
+.topbar{
+  background:var(--brand-dark);color:#dbe7f5;font-size:.82rem;
+  padding:.4rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center}
+.topbar a{color:#e8f1fb}
+
+/* 头部导航 */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header .wrap{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.02rem,1.6vw,1.28rem);
+  color:var(--brand-dark);letter-spacing:.02em;white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-weight:700;
+}
+.search-form{display:flex;align-items:center;gap:.4rem;margin-left:.6rem}
+.search-form input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;
+  width:min(38vw,210px);background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-form input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-form button{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.45rem .85rem;font-weight:600;
+}
+.search-form button:hover{background:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12325a 0%,#1f5fa8 55%,#2b7ec4 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,134,42,.42),transparent 55%);
+  pointer-events:none;
+}
+.hero .wrap{
+  position:relative;z-index:2;display:grid;gap:2rem;
+  grid-template-columns:1.05fr .95fr;align-items:center;
+  padding:clamp(2.2rem,5vw,4.2rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.6rem,3.4vw,2.55rem);line-height:1.3;margin:.4rem 0 .8rem;
+  letter-spacing:.01em;
+}
+.hero p{color:#dce8f6;margin:0 0 1.3rem;max-width:46ch}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.28rem .75rem;border-radius:999px;font-size:.82rem;color:#fff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,134,42,.32)}
+.btn-primary:hover{background:#c9751d}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:.9rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:.8rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.15rem;color:#fff}
+.hero-stats span{font-size:.78rem;color:#cfe0f3}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,4.6vw,3.6rem) 0}
+.section-head{max-width:66ch;margin-bottom:1.6rem}
+.eyebrow{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;
+}
+h2{font-size:clamp(1.32rem,2.4vw,1.85rem);line-height:1.35;margin:.3rem 0 .6rem}
+h3{font-size:clamp(1.05rem,1.5vw,1.2rem);margin:.9rem 0 .5rem}
+.lead{color:var(--ink-soft);margin:0}
+.alt{background:#fff}
+
+/* 关键词标签筛选 */
+.filterbar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;color:var(--ink-soft);font-weight:600;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(21,66,115,.16);border-color:#b9cde6}
+.card .thumb{aspect-ratio:16/9;object-fit:cover;width:100%;background:var(--brand-soft)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-top:0}
+.card-body p{color:var(--ink-soft);font-size:.93rem;margin:0 0 .9rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem}
+.tag{
+  font-size:.76rem;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.16rem .55rem;border-radius:6px;font-weight:600;
+}
+.tag.warm{background:var(--accent-soft);color:#a75c10}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:9px;
+  padding:.32rem .68rem;font-size:.82rem;color:var(--ink-soft);font-weight:600;
+  transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.mini-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn.liked[aria-pressed="true"]{background:#d6455d;border-color:#d6455d;color:#fff}
+
+/* 高亮区块 */
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:18px;
+  padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);
+}
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.list-plain{list-style:none;padding:0;margin:0}
+.list-plain li{
+  padding:.7rem 0;border-bottom:1px dashed var(--line);
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft);
+}
+.list-plain li:last-child{border-bottom:0}
+.list-plain .dot{
+  flex:0 0 auto;width:10px;height:10px;border-radius:50%;margin-top:.55rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.list-plain strong{color:var(--ink)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.05rem;
+  font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ico{color:var(--brand);font-weight:800;transition:transform .22s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.05rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.05rem 1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.2rem}
+.comment{
+  border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;margin-bottom:.7rem;background:#fbfdff;
+}
+.comment header{display:flex;justify-content:space-between;gap:.6rem;font-size:.85rem;color:var(--ink-soft);margin-bottom:.35rem}
+.comment strong{color:var(--brand-dark)}
+.comment p{margin:0;font-size:.93rem}
+.hidden{display:none}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;display:none;place-items:center;
+  box-shadow:0 8px 20px rgba(31,95,168,.35);z-index:120;
+}
+.totop.show{display:grid}
+.totop:hover{background:var(--brand-dark)}
+
+/* 页脚 */
+.footer{background:#102a47;color:#c6d6e8;padding:2.4rem 0 1.4rem;font-size:.9rem}
+.footer h3{color:#fff;font-size:1rem;margin-top:0}
+.footer a{color:#a9c6e6}
+.footer a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa9c6;
+}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:.45rem}
+
+/* 表格 */
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff;border-radius:12px;overflow:hidden}
+caption{text-align:left;font-weight:700;padding:.6rem .2rem;color:var(--ink-soft)}
+th,td{padding:.7rem .8rem;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700}
+tbody tr:hover{background:#f7fbff}
+
+/* 反馈条 */
+.notice{
+  background:var(--accent-soft);border:1px solid #f2d8b6;border-radius:14px;
+  padding:1rem 1.2rem;color:#8b4a0b;font-size:.92rem;
+}
+.notice strong{color:#733c06}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero .wrap{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .two-col{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem 1rem 1rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .5rem;border-bottom:1px solid var(--line);border-radius:0}
+  .nav-toggle{display:inline-block}
+  .search-form{margin-left:0;padding-top:.6rem;width:100%}
+  .search-form input{width:100%}
+  .header .wrap{flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;text-align:left}
+  .hero-stats>div{display:flex;gap:.6rem;align-items:baseline}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"影音在线中文资源在线",
+  "alternateName":"影音在线中文资源在线平台",
+  "url":"https://www.zhongwen-yingyin-online.example/",
+  "description":"影音在线中文资源在线平台，汇集高清影视、纪录片、音乐与中文音频资源，提供在线观影指南与分类筛选。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"影音在线中文资源在线",
+    "url":"https://www.zhongwen-yingyin-online.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhongwen-yingyin-online.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"影音在线中文资源在线平台需要注册账号吗？","acceptedAnswer":{"@type":"Answer","text":"浏览分类、查看资源简介和更新动态无需注册，收藏、点赞与评论等个性化功能支持快速账号绑定后使用。"}},
+    {"@type":"Question","name":"中文资源在线播放的清晰度如何选择？","acceptedAnswer":{"@type":"Answer","text":"播放器提供自适应清晰度，系统会依据当前网络状况自动匹配，也可手动切换标清、高清与超清档位。"}},
+    {"@type":"Question","name":"影音在线平台的资源更新频率是多少？","acceptedAnswer":{"@type":"Answer","text":"影视、纪录片和中文音频资源按周更新节目表，热门剧集与专题片库通常在发布后 24 小时内完成整理上架。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>影音在线中文资源在线 · 中文影音资源聚合与观影指南</span>
+    <span>更新日期：2026 年 12 月 3 日 · <a href="#updates">查看本周资源动态</a></span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="影音在线中文资源在线首页">
+      <span class="mark" aria-hidden="true">影</span>
+      影音在线中文资源在线
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#overview">平台概览</a>
+      <a href="#library">资源库</a>
+      <a href="#guide">观影指南</a>
+      <a href="#updates">更新动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">交流社区</a>
+      <form class="search-form" id="searchForm" role="search">
+        <label class="hidden" for="searchInput">搜索中文影音资源</label>
+        <input id="searchInput" type="search" placeholder="搜索影片、纪录片、音乐…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="badge">中文资源在线 · 每周精选更新</span>
+        <h1 id="heroTitle">影音在线中文资源在线，一站式中文影音资源与观影指南</h1>
+        <p>从高清影视到纪录片、从音乐现场到中文有声内容，影音在线中文资源在线把分散的中文资源整理成清晰可查的分类目录，帮助你在任何设备上快速找到想看的内容，并了解每一部作品的背景、亮点与观看建议。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入资源库</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影音在线中文资源在线平台的大屏观影场景，屏幕中播放中文影视作品" width="900" height="562" loading="eager">
+        <div class="hero-stats">
+          <div><strong>2.6 万+</strong><span>中文资源条目</span></div>
+          <div><strong>18</strong><span>内容分类频道</span></div>
+          <div><strong>7×24</strong><span>稳定在线播放</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" class="alt" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Platform Overview</span>
+        <h2 id="overviewTitle">影音在线中文资源在线平台概览</h2>
+        <p class="lead">影音在线中文资源在线以“找得到、看得懂、看得顺”为原则搭建内容体系。平台把影视剧集、纪录片、综艺、音乐现场、中文有声读物与配音作品归入统一目录，配合标签、年份、地区、题材等多维筛选，让中文资源在线的检索过程更加直观。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>平台如何组织中文影音资源</h3>
+          <p style="color:var(--ink-soft);margin-top:0">影音在线中文资源在线并不只是罗列条目，而是围绕观看决策重建信息结构。每条资源都包含题材标签、出品年份、语言版本、时长与内容简介，帮助用户在下决定之前就大致了解作品气质。分类频道之间允许交叉引用，例如一部历史纪录片会同时出现在“纪录片”与“历史文化”两个入口，避免因分类口径不同而遗漏。</p>
+          <ul class="list-plain">
+            <li><span class="dot" aria-hidden="true"></span><span><strong>多维筛选：</strong>按题材、年份、地区、语言、时长五类条件组合过滤，筛选结果实时反馈在页面上。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>清晰度自适应：</strong>播放器依据网络状况匹配清晰度档位，弱网环境自动降档保证连贯观看。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>内容解读：</strong>重点作品配有点评式介绍，说明看点、适合人群与相近推荐，降低选择成本。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>跨端一致：</strong>手机、平板、桌面端共享同一套分类与收藏状态，随时续接上次观看进度。</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>为什么中文资源需要系统整理</h3>
+          <p style="color:var(--ink-soft);margin-top:0">中文影音内容数量庞大，剧集、网大、纪录片、综艺、戏曲、音乐现场之间存在大量交叉，散落在不同渠道时很难被有效发现。影音在线中文资源在线的价值，在于把这些内容放回可比较、可检索的框架中，让用户按兴趣而不是按渠道寻找作品。</p>
+          <p style="color:var(--ink-soft)">同时，平台保留内容出处说明与合规提示，鼓励用户在正规授权渠道观看。中文资源在线体验的顺畅程度，既取决于带宽与编码，也取决于信息组织的清晰程度，这也是平台持续优化分类体系的原因。</p>
+          <div class="notice">
+            <strong>使用建议：</strong>优先使用站内搜索与分类筛选定位内容，再结合片长与题材标签判断是否适合自己的观看时段；夜间观影可开启护眼模式与低码率档位。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Resource Library</span>
+        <h2 id="libraryTitle">中文影音资源分类目录</h2>
+        <p class="lead">按内容属性划分的六个核心频道，覆盖从剧情长片到中文音频的常见需求。点击标签可即时筛选，卡片上的点赞与收藏状态会保存到本次会话中。</p>
+      </div>
+
+      <div class="filterbar" role="group" aria-label="资源标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部频道</button>
+        <button class="chip" data-filter="film" aria-pressed="false">高清影视</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪录片</button>
+        <button class="chip" data-filter="music" aria-pressed="false">音乐现场</button>
+        <button class="chip" data-filter="audio" aria-pressed="false">中文有声</button>
+        <button class="chip" data-filter="variety" aria-pressed="false">综艺专题</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="film" data-keys="高清影视 剧情长片 中文资源">
+          <img class="thumb" src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="高清影视频道中的中文剧情长片海报风格画面" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">高清影视</span><span class="tag warm">剧情</span></div>
+            <h3>剧情长片精选</h3>
+            <p>聚焦现实题材与家庭叙事的中文长片合集，按年代与题材分册整理，配有关键场面提示与双语字幕说明，适合希望系统回看经典剧情的观众。</p>
+            <div class="card-foot">
+              <button class="mini-btn liked" data-like aria-pressed="false">赞 <span class="num">128</span></button>
+              <button class="mini-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keys="纪录片 历史文化 中文资源在线">
+          <img class="thumb" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="纪录片频道中展现历史文献与实地拍摄的中文纪录片封面" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">纪录片</span><span class="tag warm">人文</span></div>
+            <h3>人文与历史纪录</h3>
+            <p>覆盖城市变迁、手工艺传承与自然生态的中文纪录片条目，每部附有拍摄地与导演介绍，便于按主题连续观看，形成完整的人文知识线索。</p>
+            <div class="card-foot">
+              <button class="mini-btn liked" data-like aria-pressed="false">赞 <span class="num">96</span></button>
+              <button class="mini-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="music" data-keys="音乐现场 演出 中文资源">
+          <img class="thumb" src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=70" alt="音乐现场频道中的中文演唱会舞台灯光与乐队演出画面" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">音乐现场</span><span class="tag warm">演出</span></div>
+            <h3>演唱会与音乐节</h3>
+            <p>整理中文流行、民谣与摇滚现场演出资源，标注年份、场次与曲目单信息，帮助用户快速找到想重温的经典现场段落。</p>
+            <div class="card-foot">
+              <button class="mini-btn liked" data-like aria-pressed="false">赞 <span class="num">74</span></button>
+              <button class="mini-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="audio" data-keys="中文有声 评书 播客 中文资源在线">
+          <img class="thumb" src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=70" alt="中文有声频道中的耳机与音频波形示意，代表评书与播客资源" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">中文有声</span><span class="tag warm">音频</span></div>
+            <h3>有声书与评书专区</h3>
+            <p>收录长篇有声书、传统评书与现代播客节目，支持章节跳转与倍速播放，通勤与家务时段都能获得连续的中文听觉体验。</p>
+            <div class="card-foot">
+              <button class="mini-btn liked" data-like aria-pressed="false">赞 <span class="num">63</span></button>
+              <button class="mini-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="film" data-keys="高清影视 短剧 合集 中文资源">
+          <img class="thumb" src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="短剧合集频道中手机竖屏观看中文短剧的场景" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">高清影视</span><span class="tag warm">短剧</span></div>
+            <h3>短剧与系列合集</h3>
+            <p>面向碎片时间的短剧合集，单集时长集中在三到十分钟，按题材归类成系列，便于一次连续看完一整条故事线。</p>
+            <div class="card-foot">
+              <button class="mini-btn liked" data-like aria-pressed="false">赞 <span class="num">48</span></button>
+              <button class="mini-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="variety" data-keys="综艺专题 晚会 中文资源在线">
+          <img class="thumb" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="综艺专题频道中舞台灯光与观众席的中文晚会录制场景" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">综艺专题</span><span class="tag warm">晚会</span></div>
+            <h3>晚会与综艺专题</h3>
+            <p>整理年度晚会、文化类综艺与访谈节目的主题片单，按播出时间排序，方便回看精彩段落与经典对谈。</p>
+            <div class="card-foot">
+              <button class="mini-btn liked" data-like aria-pressed="false">赞 <span class="num">55</span></button>
+              <button class="mini-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="lead" id="filterHint" style="margin-top:1.2rem;font-size:.88rem">当前显示：全部频道。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2 id="guideTitle">影音在线中文资源在线观影指南</h2>
+        <p class="lead">好的在线观影体验来自三个环节：找得准、看得清、看得稳。下面从检索方式、画质选择、设备适配与内容挑选四个角度给出具体建议。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="panel">
+          <h3>一、用三段式检索快速定位内容</h3>
+          <p style="color:var(--ink-soft);margin-top:0">第一段用主关键词确定范围，例如“纪录片”或“音乐现场”；第二段叠加限定词，如年份、地区或时长；第三段用站内搜索补充作品名或导演名。三段组合后，结果通常可以压缩到十部以内，避免在大量条目中反复翻页。</p>
+          <p style="color:var(--ink-soft)">当你不确定具体作品时，可先浏览分类频道的标签云，从中挑出两到三个感兴趣的方向，再按题材交叉筛选。中文资源在线的检索效率，往往取决于限定条件的精细程度，而不是搜索框里输入的字符数量。</p>
+        </div>
+        <div class="panel">
+          <h3>二、清晰度与带宽的平衡</h3>
+          <p style="color:var(--ink-soft);margin-top:0">播放器默认开启自适应清晰度。观看剧情片时，建议在网络稳定情况下选择高清或超清档位，细节与字幕边缘会明显更利落；移动网络环境下可降低一档，换取更少缓冲。中文有声与评书内容对带宽要求低，选择标准音频档位即可保持流畅。</p>
+          <p style="color:var(--ink-soft)">如果出现卡顿，先检查同一网络下是否有其他设备在下载大文件，再考虑手动锁定较低码率。多数缓冲问题来自瞬时带宽波动，而非内容源本身。</p>
+        </div>
+        <div class="panel">
+          <h3>三、设备与观看场景适配</h3>
+          <p style="color:var(--ink-soft);margin-top:0">手机端适合短剧、有声内容与碎片化观看，建议使用横屏观看长片以获得更宽画幅；平板适合纪录片与综艺；桌面端则更适合多标签检索与收藏管理。平台界面在 768px 与 1024px 两个断点做了布局切换，导航栏在窄屏下折叠为菜单按钮，保证触控区域充足。</p>
+        </div>
+        <div class="panel">
+          <h3>四、如何判断一部中文资源是否值得点开</h3>
+          <p style="color:var(--ink-soft);margin-top:0">先看题材标签，再看片长与出品年份，最后读两行简介。简介中的“适合人群”往往比评分更有参考价值。对于纪录片，优先选择有明确拍摄地与制作团队信息的条目；对于音乐现场，优先查看曲目单是否完整。影音在线中文资源在线为每条资源保留这些字段，就是为了让选择过程更有依据。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top:1.6rem">
+        <table>
+          <caption>常见观看场景与推荐配置</caption>
+          <thead>
+            <tr><th scope="col">观看场景</th><th scope="col">推荐频道</th><th scope="col">清晰度档位</th><th scope="col">建议设备</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>通勤路上</td><td>中文有声、评书</td><td>标准音频</td><td>手机 + 耳机</td></tr>
+            <tr><td>午后休闲</td><td>短剧合集、综艺专题</td><td>高清</td><td>手机 / 平板</td></tr>
+            <tr><td>晚间长时段</td><td>剧情长片、纪录片</td><td>超清</td><td>桌面端 / 电视</td></tr>
+            <tr><td>背景音乐</td><td>音乐现场、民谣曲目</td><td>高清</td><td>平板 / 音箱</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="updates" aria-labelledby="updatesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Weekly Updates</span>
+        <h2 id="updatesTitle">中文资源在线更新动态</h2>
+        <p class="lead">平台按周整理资源上架与专题调整情况，以下为 2026 年 12 月首周内容动态摘要。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>本周资源上架</h3>
+          <ul class="list-plain">
+            <li><span class="dot" aria-hidden="true"></span><span><strong>人文纪录系列：</strong>新增 12 集中文纪录片条目，补充拍摄地与制作团队信息，同步完善标签。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>音乐现场：</strong>整理 2025—2026 年度中文演唱会实录 8 场，附完整曲目单与时间轴索引。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>中文有声：</strong>评书专区新增两部长篇作品，支持章节跳转与倍速播放。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>分类优化：</strong>“剧情长片”与“短剧合集”拆分独立筛选条件，检索结果更贴近使用习惯。</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>技术侧体验改进</h3>
+          <ul class="list-plain">
+            <li><span class="dot" aria-hidden="true"></span><span><strong>播放器起播优化：</strong>首帧加载等待时间较上一版本下降约 18%，弱网环境下的缓冲重试更平滑。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>字幕渲染：</strong>中文字幕使用系统字体优先策略，小屏下字号自动适配，减少换行割裂。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>列表懒加载：</strong>资源卡片采用延迟加载，首屏渲染内容量减少，移动端滚动更稳定。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>无障碍改进：</strong>筛选按钮补充按下状态描述，键盘焦点顺序按视觉流向重排。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" class="alt" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="communityTitle">观影交流与评论精选</h2>
+        <p class="lead">来自影音在线中文资源在线用户的观看反馈，围绕检索体验、片单推荐与播放感受展开。可以展开查看更多评论内容。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment">
+          <header><strong>林间风声</strong><span>2026-12-01 · 纪录片频道</span></header>
+          <p>按“城市变迁”筛选出的片单很集中，简介里写了拍摄年份，挑片效率高了不少。</p>
+        </div>
+        <div class="comment">
+          <header><strong>周末放映员</strong><span>2026-12-02 · 音乐现场</span></header>
+          <p>曲目单标注很实用，直接跳到想听的那一段，不用从头拖动进度条。</p>
+        </div>
+        <div class="comment extra hidden">
+          <header><strong>夜读人</strong><span>2026-12-02 · 中文有声</span></header>
+          <p>评书支持倍速和章节跳转，睡前听长篇很方便，字幕与音频的对齐也稳定。</p>
+        </div>
+        <div class="comment extra hidden">
+          <header><strong>光影视界</strong><span>2026-12-03 · 高清影视</span></header>
+          <p>短剧合集按故事线归类，一次看完一整条线，比零散找单集省心很多。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.8rem">
+          <button class="mini-btn" id="moreComments" aria-expanded="false">展开更多评论</button>
+          <button class="mini-btn" id="copyLink">复制当前链接</button>
+          <button class="mini-btn" id="feedbackBtn">意见反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">影音在线中文资源在线常见问题</h2>
+        <p class="lead">关于账号、清晰度、更新频率与内容合规的常见疑问，点击问题可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影音在线中文资源在线需要注册账号吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>浏览分类目录、查看资源简介与更新动态无需注册。收藏、点赞与评论等个性化功能在绑定账号后可用，绑定过程支持手机号验证，历史收藏会跨设备同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中文资源在线播放时如何选择清晰度？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>播放器提供自适应清晰度档位，系统根据当前带宽自动匹配；也可以在播放控制栏手动切换标清、高清与超清。切换后若出现缓冲，建议保持当前档位十秒以上观察稳定性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台资源更新频率是怎样的？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>影视、纪录片与中文音频按周更新节目表，热门剧集与专题片库通常在发布后 24 小时内完成条目整理与标签补充。每周三会在更新动态板块公布当周调整说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索结果较少时怎么办？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>尝试减少限定条件，例如只保留年份或只保留题材其一；也可以使用同义词，如“纪录片”与“纪录影片”、“音乐现场”与“演唱会”。站内搜索会在无结果时给出相近条目提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容出处与版权如何标注？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>平台在条目中标注内容出处与推荐观看渠道，鼓励用户通过正规授权平台观看。若发现标注缺失或有误，可通过意见反馈入口提交，我们会在核实后更新条目信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">关于影音在线中文资源在线</h2>
+        <p class="lead">影音在线中文资源在线由一支专注中文内容整理与技术优化的团队维护，我们希望中文影音资源被更有序地组织，也希望每一次点击都能更快抵达想看的内容。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="panel">
+          <h3>内容整理标准</h3>
+          <p style="color:var(--ink-soft);margin:0">每条资源需填写题材、年份、语言、时长与简介五项基础字段，缺项条目不进入推荐位，确保目录信息完整可比较。</p>
+        </div>
+        <div class="panel">
+          <h3>体验优化方向</h3>
+          <p style="color:var(--ink-soft);margin:0">持续打磨检索、筛选与播放三条主链路，重点关注移动端首屏速度、字幕可读性与弱网环境下的连贯性。</p>
+        </div>
+        <div class="panel">
+          <h3>用户反馈机制</h3>
+          <p style="color:var(--ink-soft);margin:0">通过页面反馈入口收集分类建议与纠错信息，按周汇总处理，重要调整会在更新动态中说明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>影音在线中文资源在线</h3>
+        <p style="color:#a9c6e6;margin-top:0">中文影音资源聚合与观影指南平台，覆盖高清影视、纪录片、音乐现场与中文有声内容，致力于提供清晰有序的中文资源在线体验。</p>
+      </div>
+      <div>
+        <h3>频道入口</h3>
+        <ul>
+          <li><a href="#library">资源库</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#updates">更新动态</a></li>
+          <li><a href="#community">交流社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#community">意见反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>资源以中文内容为主</li>
+          <li>标注出处与观看建议</li>
+          <li>鼓励正规渠道观看</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 影音在线中文资源在线 · 中文资源在线内容整理与技术维护</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var filterHint = document.getElementById('filterHint');
+  var names = {all:'全部频道', film:'高清影视', doc:'纪录片', music:'音乐现场', audio:'中文有声', variety:'综艺专题'};
+  function applyFilter(key){
+    cards.forEach(function(card){
+      var show = (key === 'all') || card.getAttribute('data-cat') === key;
+      card.style.display = show ? '' : 'none';
+    });
+    filterHint.textContent = '当前显示：' + (names[key] || '全部频道') + '。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 站内搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  function doSearch(q){
+    q = (q || '').trim().toLowerCase();
+    if(!q){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter')==='all' ? 'true':'false'); });
+      applyFilter('all');
+      toast('已恢复显示全部频道');
+      return;
+    }
+    var count = 0;
+    cards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keys')||'')).toLowerCase();
+      var match = text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    filterHint.textContent = '搜索“' + q + '”匹配到 ' + count + ' 个资源频道。';
+    if(count > 0){
+      toast('已筛选出 ' + count + ' 个相关频道');
+      document.getElementById('library').scrollIntoView({behavior:'smooth', block:'start'});
+    } else {
+      toast('没有匹配结果，试试“纪录片”“音乐现场”等关键词');
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch(searchInput.value);
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = n - 1;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = n + 1;
+        toast('已点赞，感谢支持');
+      }
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      toast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var extras = document.querySelectorAll('.comment.extra');
+    var expanded = moreBtn.getAttribute('aria-expanded') === 'true';
+    extras.forEach(function(el){ el.classList.toggle('hidden', expanded); });
+    moreBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    moreBtn.textContent = expanded ? '展开更多评论' : '收起评论';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈提示 */
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    toast('反馈入口已记录，请通过 help@zhongwen-yingyin-online.example 提交详情');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
